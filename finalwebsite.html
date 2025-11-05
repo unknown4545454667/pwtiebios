@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gen Z Bio Symbol Ideas</title>
+
+  <!-- Icons & Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-1: #0f0b1a;            /* deep navy */
+      --bg-2: #1a1129;            /* dark purple */
+      --accent: #ff2d75;          /* vibrant pink */
+      --accent-2: #ff5e9c;        /* lighter pink */
+      --accent-3: #c62368;        /* darker pink */
+      --card-bg: rgba(255,255,255,0.05);
+      --glass: rgba(255,255,255,0.08);
+      --soft-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      --glow: 0 6px 30px rgba(255,45,117,0.25);
+      --glass-border: rgba(255,255,255,0.08);
+      --muted: rgba(255,255,255,0.7);
+      --text: #ffffff;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family:'Poppins',sans-serif;
+      background: linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 60%);
+      color: var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      min-height:100vh;
+    }
+
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+    /* Header */
+    .header{
+      position:sticky; top:0; z-index:1200;
+      background: linear-gradient(180deg, rgba(15,11,26,0.85), rgba(15,11,26,0.45));
+      backdrop-filter: blur(12px);
+      padding:16px 0;
+      border-bottom: 1px solid rgba(255,45,117,0.12);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .logo{display:flex;align-items:center;gap:10px;font-family:'Montserrat',sans-serif;color:var(--accent);font-size:1.5rem;font-weight:800;letter-spacing:-0.5px}
+    .logo i{filter:drop-shadow(0 6px 14px rgba(255,45,117,0.25)); transform:translateY(-1px)}
+    .hdr-actions{display:flex;gap:10px;align-items:center}
+
+    /* Buttons */
+    .btn{
+      background:transparent;border:1px solid rgba(255,255,255,0.08);
+      color:var(--muted);padding:10px 16px;border-radius:12px;cursor:pointer;font-weight:600;
+      display:inline-flex;align-items:center;gap:8px;transition:all .18s ease;
+      font-size:0.95rem;
+    }
+    .btn.primary{
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      border: 1px solid rgba(255,45,117,0.25);
+      color: #fff;
+      box-shadow: var(--glow);
+    }
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08); color:var(--muted)}
+    .btn.small{padding:8px 12px;font-size:.92rem}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(255,45,117,0.2)}
+
+    /* Hero */
+    .hero{padding:100px 0 60px;text-align:center;position:relative}
+    .hero-badge{display:inline-block;padding:8px 18px;border-radius:999px;background:linear-gradient(90deg, rgba(255,45,117,0.15), transparent);color:var(--accent);border:1px solid rgba(255,45,117,0.15);font-weight:600;margin-bottom:20px}
+    .hero h1{font-family:'Montserrat',sans-serif;font-size:3.8rem;margin:18px 0 12px;background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-1px;font-weight:900}
+    .hero p{max-width:720px;margin:0 auto;color:rgba(255,255,255,0.8);font-size:1.1rem;line-height:1.6}
+
+    .hero-actions{display:flex;gap:12px;justify-content:center;margin-top:24px;flex-wrap:wrap}
+
+    /* Stats */
+    .stats{display:flex;gap:18px;justify-content:center;margin-top:32px;flex-wrap:wrap}
+    .stat-item{background:var(--card-bg);padding:14px 20px;border-radius:14px;border:1px solid var(--glass-border);min-width:140px;text-align:center;backdrop-filter:blur(10px)}
+    .stat-number{font-weight:800;color:var(--accent);font-size:1.4rem}
+    .stat-label{font-size:.9rem;color:rgba(255,255,255,0.7);margin-top:6px}
+
+    /* Sections */
+    .section{padding:70px 0}
+    .section-title{text-align:center;font-family:'Montserrat',sans-serif;font-size:2.4rem;margin-bottom:24px;color:var(--accent);position:relative;font-weight:800}
+    .section-title::after{content:'';display:block;width:100px;height:4px;margin:14px auto 0;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+
+    /* AI Generator */
+    .ai-generator{background:var(--card-bg);border-radius:16px;padding:28px;border:1px solid rgba(255,255,255,0.08);margin-bottom:40px;backdrop-filter:blur(10px)}
+    .ai-generator h3{font-family:'Montserrat',sans-serif;font-size:1.5rem;margin-bottom:16px;color:var(--accent)}
+    .ai-input-group{display:flex;gap:12px;margin-bottom:16px}
+    .ai-input{flex:1;background:transparent;border:1px solid rgba(255,255,255,0.1);padding:14px 18px;border-radius:12px;color:#fff;font-size:1rem}
+    .ai-input::placeholder{color:rgba(255,255,255,0.5)}
+    .ai-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:20px}
+    .ai-result-card{background:rgba(255,255,255,0.03);border-radius:12px;padding:16px;border:1px solid rgba(255,255,255,0.05);text-align:center;cursor:pointer;transition:all .2s ease}
+    .ai-result-card:hover{transform:translateY(-5px);background:rgba(255,45,117,0.05);border-color:rgba(255,45,117,0.15)}
+
+    /* Controls */
+    .controls{display:flex;gap:12px;justify-content:center;align-items:center;margin-bottom:20px;flex-wrap:wrap}
+    .search{background:transparent;border:1px solid rgba(255,255,255,0.1);padding:12px 16px;border-radius:12px;color:#fff;min-width:280px;font-size:1rem}
+    .search::placeholder{color:rgba(255,255,255,0.5)}
+
+    /* Grid & Cards */
+    .bio-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+    .bio-card{background:linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));border-radius:14px;padding:18px;border:1px solid rgba(255,255,255,0.06);box-shadow:var(--soft-shadow);position:relative;overflow:hidden;transition:transform .25s ease, box-shadow .25s ease;backdrop-filter:blur(10px)}
+    .bio-card:hover{transform:translateY(-8px);box-shadow:0 20px 60px rgba(255,45,117,0.2);border-color:rgba(255,45,117,0.2)}
+    .bio-content{color:#ffeef7;text-align:center;font-size:1.05rem;margin-bottom:14px;word-break:break-word;line-height:1.5}
+    .bio-actions{display:flex;gap:10px;justify-content:center}
+
+    .copy-btn{background:transparent;border:1px solid rgba(255,255,255,0.1);color:var(--muted);padding:8px 14px;border-radius:10px;cursor:pointer;font-weight:600;transition:all .15s ease}
+    .copy-btn:hover{background:rgba(255,45,117,0.1);color:#fff;border-color:rgba(255,45,117,0.2)}
+
+    .emoji-combos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+    .emoji-combo-card{background:var(--card-bg);padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,0.06);text-align:center;font-size:1.8rem;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease;backdrop-filter:blur(10px)}
+    .emoji-combo-card:hover{transform:translateY(-6px);box-shadow:0 18px 46px rgba(255,45,117,0.15);border-color:rgba(255,45,117,0.15)}
+
+    .symbols-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:12px}
+    .symbol-card{background:var(--card-bg);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.06);text-align:center;font-size:1.4rem;cursor:pointer;transition:transform .16s ease;backdrop-filter:blur(10px)}
+    .symbol-card:hover{transform:translateY(-5px);box-shadow:0 12px 34px rgba(255,45,117,0.1);border-color:rgba(255,45,117,0.1)}
+
+    .load-more{display:block;margin:24px auto 0;padding:12px 24px;border-radius:12px;border:1px solid rgba(255,45,117,0.2);background:transparent;color:var(--muted);cursor:pointer;font-weight:700;transition:all .2s ease}
+    .load-more:hover{background:linear-gradient(90deg, rgba(255,45,117,0.1), rgba(255,94,156,0.05));color:#fff;transform:translateY(-2px)}
+
+    /* small utils */
+    .muted{color:rgba(255,255,255,0.6)}
+    .center{display:flex;align-items:center;justify-content:center}
+
+    /* back-to-top */
+    #topBtn{position:fixed;right:20px;bottom:24px;width:50px;height:50px;border-radius:50%;border:none;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;display:none;cursor:pointer;box-shadow:0 10px 30px rgba(255,45,117,0.25);font-size:1.2rem;z-index:1000}
+    #topBtn.show{display:flex;align-items:center;justify-content:center}
+
+    /* responsive adjustments */
+    @media (max-width:768px){
+      .hero h1{font-size:2.6rem}
+      .controls{padding:0 10px}
+      .ai-input-group{flex-direction:column}
+      .section-title{font-size:2rem}
+    }
+
+    /* tiny confetti for copy */
+    .confetti{position:absolute;inset:0;pointer-events:none}
+    .confetti span{position:absolute;width:6px;height:8px;border-radius:2px;opacity:0;animation:pop .95s cubic-bezier(.22,.9,.32,1) forwards}
+    @keyframes pop{0%{transform:translateY(0) scale(1);opacity:1}100%{transform:translateY(-50px) scale(.6);opacity:0}}
+
+    /* Floating elements for visual interest */
+    .floating{animation:float 6s ease-in-out infinite}
+    @keyframes float{0%{transform:translateY(0px)}50%{transform:translateY(-15px)}100%{transform:translateY(0px)}}
+
+    /* Improved random bio modal */
+    .random-bio-modal{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(15,11,26,0.9);display:flex;align-items:center;justify-content:center;z-index:2000;backdrop-filter:blur(10px)}
+    .random-bio-content{background:linear-gradient(135deg, var(--bg-1), var(--bg-2));border-radius:20px;padding:30px;max-width:500px;width:90%;border:1px solid rgba(255,45,117,0.2);box-shadow:0 25px 80px rgba(255,45,117,0.2);position:relative}
+    .random-bio-close{position:absolute;top:15px;right:15px;background:transparent;border:none;color:var(--muted);font-size:1.5rem;cursor:pointer}
+    .random-bio-title{font-family:'Montserrat',sans-serif;color:var(--accent);font-size:1.4rem;margin-bottom:15px;text-align:center}
+    .random-bio-text{font-size:1.2rem;text-align:center;margin-bottom:20px;line-height:1.5;padding:10px}
+    .random-bio-actions{display:flex;justify-content:center;gap:12px}
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><i class="fas fa-stars"></i> Bio Symbol Ideas</div>
+      <div class="hdr-actions">
+        <button id="randomBioBtn" class="btn ghost small"><i class="fas fa-magic"></i> Random</button>
+        <button id="generateBtn" class="btn ghost small"><i class="fas fa-bolt"></i> Generate</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container center" style="flex-direction:column">
+        <div class="hero-badge"><i class="fas fa-robot"></i> Advanced AI Bio Generator</div>
+        <h1 id="typingText">Gen Z Bio Symbol Ideas</h1>
+        <p>Create the perfect aesthetic bios, emoji combos, and symbols with our advanced AI generator. Copy with one click for Instagram, TikTok, and more.</p>
+
+        <div class="hero-actions" style="margin-top:24px">
+          <button id="discoverBtn" class="btn primary"><i class="fas fa-fire"></i> Explore Bios</button>
+          <button id="symbolsBtn" class="btn ghost"><i class="fas fa-sparkles"></i> View Symbols</button>
+        </div>
+
+        <div class="stats" style="margin-top:32px">
+          <div class="stat-item"><div class="stat-number">500+</div><div class="stat-label muted">Aesthetic Bios</div></div>
+          <div class="stat-item"><div class="stat-number">300+</div><div class="stat-label muted">Emoji Combos</div></div>
+          <div class="stat-item"><div class="stat-number">200+</div><div class="stat-label muted">Symbols</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI Generator -->
+    <section class="section" id="ai-generator">
+      <div class="container">
+        <h2 class="section-title">Advanced AI Bio Generator</h2>
+        
+        <div class="ai-generator">
+          <h3>Create Custom Bios Instantly</h3>
+          <p style="margin-bottom:20px;color:var(--muted)">Describe the type of bio you want, and our advanced AI will generate unique, creative options for you.</p>
+          
+          <div class="ai-input-group">
+            <input id="aiInput" class="ai-input" placeholder="e.g., soft aesthetic, main character energy, funny, aesthetic with flowers...">
+            <button id="aiGenerateBtn" class="btn primary">Generate</button>
+          </div>
+          
+          <div id="aiResults" class="ai-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bios -->
+    <section class="section" id="bios">
+      <div class="container">
+        <h2 class="section-title">Trending Bios</h2>
+
+        <div class="controls">
+          <input id="searchInput" class="search" placeholder="Search for specific bio types...">
+          <button id="randomizeBtn" class="btn ghost"><i class="fas fa-random"></i> Randomize</button>
+        </div>
+
+        <div id="bioGrid" class="bio-grid"></div>
+        <button id="loadMoreBtn" class="load-more">Load More Bios</button>
+      </div>
+    </section>
+
+    <!-- Emoji combos -->
+    <section class="section" id="emojis">
+      <div class="container">
+        <h2 class="section-title">Popular Emoji Combos</h2>
+        <div id="emojiCombosGrid" class="emoji-combos-grid"></div>
+        <button id="loadMoreEmojiBtn" class="load-more">Load More Emoji Combos</button>
+      </div>
+    </section>
+
+    <!-- Symbols -->
+    <section class="section" id="symbols">
+      <div class="container">
+        <h2 class="section-title">Aesthetic Symbols</h2>
+        <div id="symbolsGrid" class="symbols-grid"></div>
+        <button id="loadMoreSymbolsBtn" class="load-more">Load More Symbols</button>
+      </div>
+    </section>
+
+  </main>
+
+  <button id="topBtn" title="Back to top">⬆</button>
+
+  <footer style="padding:30px 0;text-align:center;color:rgba(255,255,255,0.6);border-top:1px solid rgba(255,255,255,0.08)">
+    © 2025 Bio Symbol Ideas • Made with <i class="fas fa-heart" style="color:var(--accent)"></i> for Gen Z
+  </footer>
+
+  <!-- Random Bio Modal -->
+  <div id="randomBioModal" class="random-bio-modal" style="display:none">
+    <div class="random-bio-content">
+      <button class="random-bio-close" id="closeRandomBio">&times;</button>
+      <h3 class="random-bio-title">Random Bio</h3>
+      <div class="random-bio-text" id="randomBioText"></div>
+      <div class="random-bio-actions">
+        <button class="btn primary" id="copyRandomBio"><i class="far fa-copy"></i> Copy</button>
+        <button class="btn ghost" id="newRandomBio"><i class="fas fa-sync"></i> New Random</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ---------- Data ---------- */
+    const allBios = [
+      "Living my best life on airplane mode ✈️📴",
+      "Serving main character energy all day 🎬⚡",
+      "Too glam to give a damn 💄💁‍♀️",
+      "Just winging it – life, eyeliner, everything 👁🕊",
+      "Stay delulu, it's the solulu 🌈",
+      "Hot mess but make it aesthetic 🌸",
+      "Soft girl era unlocked ✨",
+      "Glow so hard, WiFi jealous 💫",
+      "POV: I'm iconic 🪞",
+      "Livin' the dream, one pajama day at a time 🛌🌈",
+      "Sipping that fresh tea of authenticity 🍵💅",
+      "Bored in the house and I'm in the house bored 🏠😑",
+      "I'm not lazy, just on energy-saving mode 🛌🔋",
+      "Certified overthinker and meme enthusiast 🧠🐸",
+      "Adulting on pause – send help or pizza 🍕🆘",
+      "My autocorrect is sassier than I am 📱🙃",
+      "Running on caffeine and chaos ☕️",
+      "When life gives you lemons, make aesthetic content 🍋📸",
+      "Doing my best, but mostly just vibing 😌",
+      "Chasing sunsets and dopamine hits 🌇🧡",
+      "Not all who wander are lost, but I sure am 🗺❓",
+      "Catch flights, not feelings ✈️",
+      "Making memories we'll never remember with friends we'll never forget 🤳👯",
+      "Making memories and questionable choices 🍕",
+      "Just here to avoid friends and responsibilities 🤫",
+      "Out of office, into the snacks 🍪",
+      "Main character energy 24/7 💫",
+      "Soft aesthetic only 🌸✨",
+      "Living in my own movie 🎬",
+      "Vibes and good times only ✌️",
+      "Aesthetic overload 💖",
+      "Here for a good time, not a long time ⏳",
+      "Professional overthinker 🧠",
+      "Creating my own sunshine ☀️",
+      "Good vibes and cute aesthetics 🌈",
+      "Just a girl with big dreams ✨",
+      "Living my soft girl era 🌸",
+      "Making my own magic 🔮",
+      "Here for the plot 📖",
+      "Living my main character moment 🎭",
+      "Just a vibe 🌊",
+      "Creating my own fairytale 🧚",
+      "Living my best cottagecore life 🍄",
+      "Soft and aesthetic 🌷",
+      "Just a dreamer 🌙",
+      "Living my fantasy ✨",
+      "Main character energy activated ⚡",
+      "Just here for the aesthetics 🎨",
+      "Living my soft life 🌸",
+      "Creating my own sunshine 🌞",
+      "Just a girl with big dreams 💫"
+    ];
+
+    const allEmojiCombos = [
+      "🌸✨💖🌙🦋",
+      "🍓🎀💕🐇🌈",
+      "🌺💫🌟🎨🖌️",
+      "🍬🧁💝🎂🍰",
+      "🌊🐚💎🌅🏝️",
+      "📚✏️🎓💡🌟",
+      "🎵🎶🎤🎧💃",
+      "☕📖🛋️🐱🌧️",
+      "🎮👾🕹️💻🌟",
+      "🏹🎯💘🌟✨",
+      "🌙⭐💫🌠✨",
+      "🐇🍄🧚🌿✨",
+      "🎀💌💘💝💖",
+      "🌺🌸💮🏵️🌷",
+      "🍇🍓🍒🍑🍎",
+      "🐚🌊💦🏖️☀️",
+      "📸🎞️🌟💫✨",
+      "🎨🖼️✏️🎭🌟",
+      "☁️🌈⭐🌧️🌞",
+      "🦢💎🏰👑✨",
+      "💫🌙✨🌟⭐",
+      "🌸🌺🌷💐🌼",
+      "💖💕💗💓💞",
+      "🐰🦄🐱🐶🐹",
+      "🍦🍧🍨🎂🍭",
+      "🌊🏖️🐚☀️🌴",
+      "📚🖋️📖✏️🎓",
+      "🎵🎶🎤🎧🎼",
+      "☕🍵🥤🧋🍫",
+      "🌈☁️⭐🌞⚡"
+    ];
+
+    const allSymbols = [
+      "☆","★","♡","♥","✦","✧","✿","❀","❁","✾",
+      "♱","♰","☙","♔","♕","♖","♗","♘","♙","♚",
+      "☀","☁","☂","☃","☄","☉","☊","☋","☎","☕",
+      "☖","☗","☘","☙","☚","☛","☜","☝","☞","☟",
+      "✡","☸","☯","✠","♆","♅","♄","♃","♂","♁",
+      "♀","♊","♉","♈","♇","♆","♅","♄","♃","♂"
+    ];
+
+    // Advanced AI Generation Templates
+    const bioTemplates = {
+      soft: [
+        "Living my soft {adj} life {emoji}",
+        "Just a {adj} girl with {adj} dreams {emoji}",
+        "Soft and {adj} vibes only {emoji}",
+        "{adj} aesthetic {emoji}",
+        "Living in a {adj} dream {emoji}",
+        "{adj} soul with {adj} energy {emoji}",
+        "My {adj} era is here {emoji}",
+        "{adj} thoughts, {adj} heart {emoji}",
+        "Soft {adj} and {adj} vibes {emoji}",
+        "Living the {adj} soft life {emoji}"
+      ],
+      aesthetic: [
+        "Aesthetic {adj} moments {emoji}",
+        "Living for the {adj} aesthetic {emoji}",
+        "{adj} vibes and {adj} aesthetics {emoji}",
+        "Just here for the {adj} aesthetic {emoji}",
+        "{adj} aesthetic overload {emoji}",
+        "Curating {adj} aesthetics daily {emoji}",
+        "My life is a {adj} aesthetic mood board {emoji}",
+        "Aesthetic {adj} and {adj} vibes {emoji}",
+        "Living in a {adj} aesthetic dream {emoji}",
+        "My aesthetic is {adj} and {adj} {emoji}"
+      ],
+      main: [
+        "Main character {adj} energy {emoji}",
+        "Living my {adj} main character moment {emoji}",
+        "{adj} main character vibes {emoji}",
+        "The {adj} main character {emoji}",
+        "Main character {adj} era {emoji}",
+        "Starring in my own {adj} movie {emoji}",
+        "The {adj} protagonist of my story {emoji}",
+        "Living like the {adj} main character {emoji}",
+        "{adj} main character energy activated {emoji}",
+        "This is my {adj} main character arc {emoji}"
+      ],
+      funny: [
+        "{adj} and {adj} vibes {emoji}",
+        "Just a {adj} person with {adj} energy {emoji}",
+        "{adj} humor only {emoji}",
+        "Living my {adj} life {emoji}",
+        "{adj} and proud {emoji}",
+        "Professional {adj} enthusiast {emoji}",
+        "Certified {adj} and {adj} {emoji}",
+        "My personality is {adj} and {adj} {emoji}",
+        "{adj} vibes, {adj} energy {emoji}",
+        "Just here for the {adj} and {adj} {emoji}"
+      ],
+      cottagecore: [
+        "Living my best {adj} cottagecore life {emoji}",
+        "{adj} cottagecore dreams {emoji}",
+        "Cottagecore {adj} and {adj} {emoji}",
+        "My {adj} cottagecore era {emoji}",
+        "Cottagecore {adj} vibes {emoji}",
+        "Living in a {adj} cottagecore fantasy {emoji}",
+        "{adj} cottagecore aesthetic {emoji}",
+        "Cottagecore {adj} soul {emoji}",
+        "{adj} and {adj} cottagecore dreams {emoji}",
+        "My life is {adj} cottagecore {emoji}"
+      ],
+      dark: [
+        "{adj} dark academia vibes {emoji}",
+        "Living my {adj} dark aesthetic {emoji}",
+        "{adj} and {adj} dark vibes {emoji}",
+        "My {adj} dark era {emoji}",
+        "{adj} dark aesthetic dreams {emoji}",
+        "Dark {adj} and {adj} energy {emoji}",
+        "{adj} soul with dark {adj} vibes {emoji}",
+        "Living the {adj} dark aesthetic life {emoji}",
+        "{adj} dark academia moments {emoji}",
+        "My aesthetic is {adj} and dark {emoji}"
+      ],
+      default: [
+        "{adj} {adj} vibes {emoji}",
+        "Living my {adj} life {emoji}",
+        "{adj} energy {emoji}",
+        "{adj} moments {emoji}",
+        "{adj} and {adj} {emoji}",
+        "{adj} soul with {adj} dreams {emoji}",
+        "Just a {adj} person with {adj} energy {emoji}",
+        "{adj} vibes only {emoji}",
+        "Living the {adj} life {emoji}",
+        "{adj} and {adj} energy {emoji}"
+      ]
+    };
+
+    const adjectives = {
+      soft: ["dreamy", "soft", "pastel", "fluffy", "gentle", "delicate", "ethereal", "whimsical", "fairy", "magical", "cotton candy", "velvet", "silky", "feathery", "misty", "pastel", "lavender", "rose gold", "peach", "blush"],
+      aesthetic: ["aesthetic", "vintage", "moody", "cinematic", "artsy", "visual", "curated", "stylized", "harmonious", "balanced", "minimal", "maximal", "cohesive", "themed", "coordinated", "matching", "complementary", "contrasting", "monochrome", "colorful"],
+      main: ["iconic", "main", "central", "primary", "leading", "star", "hero", "protagonist", "focal", "dominant", "principal", "chief", "foremost", "paramount", "premier", "supreme", "ultimate", "definitive", "quintessential", "archetypal"],
+      funny: ["silly", "goofy", "funny", "hilarious", "witty", "comical", "humorous", "amusing", "entertaining", "laughable", "ridiculous", "absurd", "nonsensical", "quirky", "eccentric", "peculiar", "odd", "strange", "bizarre", "weird"],
+      cottagecore: ["rustic", "cozy", "wholesome", "natural", "earthy", "organic", "rural", "pastoral", "bucolic", "idyllic", "tranquil", "serene", "peaceful", "calm", "quiet", "simple", "humble", "modest", "unassuming", "authentic"],
+      dark: ["mysterious", "enigmatic", "brooding", "melancholic", "somber", "serious", "intense", "profound", "deep", "philosophical", "intellectual", "academic", "scholarly", "erudite", "learned", "knowledgeable", "wise", "thoughtful", "contemplative", "reflective"],
+      default: ["good", "positive", "happy", "great", "amazing", "wonderful", "fantastic", "excellent", "awesome", "cool", "nice", "pleasant", "enjoyable", "delightful", "satisfying", "fulfilling", "rewarding", "gratifying", "pleasurable", "comforting"]
+    };
+
+    const emojis = {
+      soft: ["🌸", "✨", "🦋", "💖", "🌙", "🍓", "🐇", "🌈", "🌺", "💫", "🕊️", "🌷", "🌼", "🫧", "🎀", "💕", "💗", "💓", "💞", "💝"],
+      aesthetic: ["🎨", "📸", "🎬", "🖼️", "🎭", "📚", "✏️", "🖋️", "🎞️", "📽️", "🩰", "🎻", "🎹", "🎧", "📻", "💿", "📀", "📼", "🔮", "✨"],
+      main: ["👑", "💫", "🌟", "⭐", "⚡", "🎯", "🏆", "🎖️", "🥇", "🔱", "💎", "🔮", "✨", "🌠", "🗝️", "⚜️", "🔸", "🔹", "🔺", "🔻"],
+      funny: ["😂", "🤣", "😜", "🤪", "😹", "👻", "💀", "🃏", "🎭", "🤡", "🦄", "🍌", "🍕", "🌮", "🍦", "🎪", "🎰", "🎲", "🪅", "🪩"],
+      cottagecore: ["🍄", "🌿", "🐌", "🦔", "🐦", "🌾", "🍂", "🍁", "☕", "🫖", "🍞", "🧺", "🕯️", "📖", "🪵", "🪴", "🌻", "🌼", "🐝", "🦋"],
+      dark: ["📖", "🖋️", "☕", "🕯️", "🌙", "⚰️", "🔮", "⚗️", "🧪", "🔬", "📜", "✒️", "🪶", "🌑", "🌒", "🌓", "🌔", "🌕", "🌖", "🌗"],
+      default: ["✨", "🌟", "💫", "⭐", "🔥", "💖", "💕", "👍", "👌", "🤙", "🤘", "✌️", "🤞", "🖤", "💜", "💙", "💚", "💛", "🧡", "❤️"]
+    };
+
+    // Advanced AI Generation
+    function generateAdvancedBios(userInput, count = 6) {
+      const results = [];
+      
+      // Determine the category based on user input
+      let category = 'default';
+      const inputLower = userInput.toLowerCase();
+      
+      if (inputLower.includes('soft') || inputLower.includes('pastel') || inputLower.includes('cute')) {
+        category = 'soft';
+      } else if (inputLower.includes('aesthetic') || inputLower.includes('vintage') || inputLower.includes('visual')) {
+        category = 'aesthetic';
+      } else if (inputLower.includes('main') || inputLower.includes('character') || inputLower.includes('protagonist')) {
+        category = 'main';
+      } else if (inputLower.includes('funny') || inputLower.includes('humor') || inputLower.includes('comedy')) {
+        category = 'funny';
+      } else if (inputLower.includes('cottagecore') || inputLower.includes('cottage') || inputLower.includes('rural')) {
+        category = 'cottagecore';
+      } else if (inputLower.includes('dark') || inputLower.includes('academia') || inputLower.includes('moody')) {
+        category = 'dark';
+      }
+      
+      for (let i = 0; i < count; i++) {
+        const template = bioTemplates[category][Math.floor(Math.random() * bioTemplates[category].length)];
+        let bio = template;
+        
+        // Replace {adj} with random adjectives
+        while (bio.includes('{adj}')) {
+          const adjList = adjectives[category];
+          bio = bio.replace('{adj}', adjList[Math.floor(Math.random() * adjList.length)]);
+        }
+        
+        // Replace {emoji} with random emoji
+        if (bio.includes('{emoji}')) {
+          const emojiList = emojis[category];
+          bio = bio.replace('{emoji}', emojiList[Math.floor(Math.random() * emojiList.length)]);
+        }
+        
+        results.push(bio);
+      }
+      
+      return results;
+    }
+
+    function generateAdvancedEmojiCombos(count = 3) {
+      const results = [];
+      const emojiCategories = [
+        ['🌸', '✨', '💖', '🌙', '🦋', '💫', '🌟', '🕊️'],
+        ['🍓', '🎀', '💕', '🐇', '🌈', '🌺', '🫧', '💝'],
+        ['🌺', '💫', '🌟', '🎨', '🖌️', '📸', '🎬', '🖼️'],
+        ['🍬', '🧁', '💝', '🎂', '🍰', '🍩', '🍪', '🧋'],
+        ['🌊', '🐚', '💎', '🌅', '🏝️', '☀️', '🦀', '🐠'],
+        ['📚', '✏️', '🎓', '💡', '🌟', '📖', '🖋️', '📝'],
+        ['☕', '📖', '🛋️', '🐱', '🌧️', '🕯️', '🪑', '📺'],
+        ['🎮', '👾', '🕹️', '💻', '🌟', '🎯', '🕶️', '🔮']
+      ];
+      
+      for (let i = 0; i < count; i++) {
+        const category = emojiCategories[Math.floor(Math.random() * emojiCategories.length)];
+        // Shuffle and take 3-5 emojis
+        const shuffled = [...category].sort(() => 0.5 - Math.random());
+        const combo = shuffled.slice(0, 3 + Math.floor(Math.random() * 3)).join('');
+        results.push(combo);
+      }
+      
+      return results;
+    }
+
+    function generateAdvancedSymbols(count = 3) {
+      const results = [];
+      const symbolSets = [
+        ['☆', '★', '♡', '♥', '✦', '✧', '✿', '❀'],
+        ['✿', '❀', '❁', '✾', '♱', '♰', '☙', '♔'],
+        ['☀', '☁', '☂', '☃', '☄', '☉', '☊', '☋'],
+        ['♔', '♕', '♖', '♗', '♘', '♙', '♚', '♛'],
+        ['☘', '☙', '☚', '☛', '☜', '☝', '☞', '☟'],
+        ['✡', '☸', '☯', '✠', '♆', '♅', '♄', '♃'],
+        ['♀', '♊', '♉', '♈', '♇', '♆', '♅', '♄']
+      ];
+      
+      for (let i = 0; i < count; i++) {
+        const set = symbolSets[Math.floor(Math.random() * symbolSets.length)];
+        results.push(set[Math.floor(Math.random() * set.length)]);
+      }
+      
+      return results;
+    }
+
+    /* ---------- State ---------- */
+    let currentBioIndex = 0;
+    let currentEmojiComboIndex = 0;
+    let currentSymbolIndex = 0;
+    const itemsPerLoad = 12;
+
+    // localStorage keys
+    const COPY_KEY = 'biosymbol_copy_counts_v1';
+
+    function getCopyCounts(){ try{ return JSON.parse(localStorage.getItem(COPY_KEY))||{} }catch(e){return {}} }
+    function incCopyCount(key){ const c=getCopyCounts(); c[key]=(c[key]||0)+1; localStorage.setItem(COPY_KEY, JSON.stringify(c)) }
+
+    /* ---------- Helpers ---------- */
+    function escapeHTML(s){ return String(s).replace(/[&<>"']/g, (c)=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])) }
+
+    function flash(el){
+      const prevBg = el.style.background;
+      el.style.background = 'linear-gradient(90deg, rgba(255,45,117,0.2), rgba(255,94,156,0.1))';
+      el.style.color = '#fff';
+      setTimeout(()=>{ el.style.background = prevBg; el.style.color = ''; }, 600);
+    }
+
+    function tinyConfetti(parent){
+      const conf = document.createElement('div'); conf.className='confetti';
+      for(let i=0;i<8;i++){
+        const s = document.createElement('span');
+        s.style.left = (10 + Math.random()*80)+'%';
+        s.style.top = (40 + Math.random()*30)+'%';
+        s.style.background = ['#ff2d75','#ff5e9c','#ff8ab5','#ffb6d5'][Math.floor(Math.random()*4)];
+        conf.appendChild(s);
+      }
+      parent.appendChild(conf);
+      setTimeout(()=>conf.remove(),900);
+    }
+
+    /* ---------- Render Cards ---------- */
+    function createBioCard(text){
+      const d = document.createElement('div'); d.className='bio-card';
+      d.innerHTML = `<div class="bio-content">${escapeHTML(text)}</div>
+        <div class="bio-actions">
+          <button class="copy-btn" data-text="${encodeURIComponent(text)}"><i class="far fa-copy"></i> Copy</button>
+        </div>`;
+      const btn = d.querySelector('.copy-btn');
+      btn.addEventListener('click', ()=>{
+        navigator.clipboard.writeText(text).then(()=>{
+          btn.innerHTML = '<i class="fas fa-check"></i> Copied';
+          setTimeout(()=> btn.innerHTML = '<i class="far fa-copy"></i> Copy', 1100);
+          tinyConfetti(d);
+          incCopyCount(text);
+        });
+      });
+      return d;
+    }
+
+    function loadInitialBios(){
+      const grid = document.getElementById('bioGrid'); grid.innerHTML='';
+      const initial = allBios.slice(0, itemsPerLoad); currentBioIndex = itemsPerLoad;
+      initial.forEach(b => grid.appendChild(createBioCard(b)));
+      document.getElementById('loadMoreBtn').style.display = (currentBioIndex < allBios.length) ? 'block' : 'none';
+    }
+
+    function loadMoreBios(){
+      const grid = document.getElementById('bioGrid');
+      const slice = allBios.slice(currentBioIndex, currentBioIndex + itemsPerLoad);
+      slice.forEach(b => grid.appendChild(createBioCard(b)));
+      currentBioIndex += itemsPerLoad;
+      if(currentBioIndex >= allBios.length) document.getElementById('loadMoreBtn').style.display = 'none';
+    }
+
+    function createEmojiCard(combo){
+      const d = document.createElement('div'); d.className='emoji-combo-card'; d.textContent = combo;
+      d.addEventListener('click', ()=>{
+        navigator.clipboard.writeText(combo).then(()=>{ flash(d); incCopyCount(combo); });
+      });
+      return d;
+    }
+
+    function loadInitialEmojiCombos(){
+      const grid = document.getElementById('emojiCombosGrid'); grid.innerHTML='';
+      const initial = allEmojiCombos.slice(0, itemsPerLoad); currentEmojiComboIndex = itemsPerLoad;
+      initial.forEach(c => grid.appendChild(createEmojiCard(c)));
+      document.getElementById('loadMoreEmojiBtn').style.display = (currentEmojiComboIndex < allEmojiCombos.length) ? 'block' : 'none';
+    }
+
+    function loadMoreEmojiCombos(){
+      const grid = document.getElementById('emojiCombosGrid');
+      const slice = allEmojiCombos.slice(currentEmojiComboIndex, currentEmojiComboIndex + itemsPerLoad);
+      slice.forEach(c => grid.appendChild(createEmojiCard(c)));
+      currentEmojiComboIndex += itemsPerLoad;
+      if(currentEmojiComboIndex >= allEmojiCombos.length) document.getElementById('loadMoreEmojiBtn').style.display = 'none';
+    }
+
+    function createSymbolCard(sym){
+      const d = document.createElement('div'); d.className='symbol-card'; d.textContent = sym;
+      d.addEventListener('click', ()=>{
+        navigator.clipboard.writeText(sym).then(()=>{ flash(d); incCopyCount(sym); });
+      });
+      return d;
+    }
+
+    function loadInitialSymbols(){
+      const grid = document.getElementById('symbolsGrid'); grid.innerHTML='';
+      const initial = allSymbols.slice(0, itemsPerLoad*2); currentSymbolIndex = itemsPerLoad*2;
+      initial.forEach(s => grid.appendChild(createSymbolCard(s)));
+      document.getElementById('loadMoreSymbolsBtn').style.display = (currentSymbolIndex < allSymbols.length) ? 'block' : 'none';
+    }
+
+    function loadMoreSymbols(){
+      const grid = document.getElementById('symbolsGrid');
+      const slice = allSymbols.slice(currentSymbolIndex, currentSymbolIndex + itemsPerLoad*2);
+      slice.forEach(s => grid.appendChild(createSymbolCard(s)));
+      currentSymbolIndex += itemsPerLoad*2;
+      if(currentSymbolIndex >= allSymbols.length) document.getElementById('loadMoreSymbolsBtn').style.display = 'none';
+    }
+
+    /* ---------- AI Generation Display ---------- */
+    function displayAIResults(bios, emojis, symbols) {
+      const resultsContainer = document.getElementById('aiResults');
+      resultsContainer.innerHTML = '';
+      
+      // Add bios
+      bios.forEach(bio => {
+        const card = document.createElement('div');
+        card.className = 'ai-result-card';
+        card.innerHTML = `
+          <div style="font-size:1.1rem;margin-bottom:10px">${bio}</div>
+          <button class="copy-btn small"><i class="far fa-copy"></i> Copy</button>
+        `;
+        
+        card.querySelector('.copy-btn').addEventListener('click', (e) => {
+          e.stopPropagation();
+          navigator.clipboard.writeText(bio).then(() => {
+            const btn = card.querySelector('.copy-btn');
+            btn.innerHTML = '<i class="fas fa-check"></i> Copied';
+            setTimeout(() => btn.innerHTML = '<i class="far fa-copy"></i> Copy', 1100);
+            tinyConfetti(card);
+            incCopyCount(bio);
+          });
+        });
+        
+        resultsContainer.appendChild(card);
+      });
+    }
+
+    /* ---------- Utilities ---------- */
+    function showRandomBio(){
+      const r = allBios[Math.floor(Math.random()*allBios.length)];
+      document.getElementById('randomBioText').textContent = r;
+      document.getElementById('randomBioModal').style.display = 'flex';
+    }
+
+    function showRandomizedBios(){
+      const grid = document.getElementById('bioGrid');
+      grid.innerHTML = '';
+      
+      // Generate 12 random bios using AI
+      const randomBios = generateAdvancedBios('random', 12);
+      randomBios.forEach(b => grid.appendChild(createBioCard(b)));
+      document.getElementById('loadMoreBtn').style.display = 'none';
+    }
+
+    /* ---------- Search ---------- */
+    function applySearch(){
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      const grid = document.getElementById('bioGrid'); grid.innerHTML='';
+      
+      if (q.length === 0) {
+        loadInitialBios();
+        return;
+      }
+      
+      // Generate AI bios based on search
+      const aiBios = generateAdvancedBios(q, 12);
+      aiBios.forEach(b => grid.appendChild(createBioCard(b)));
+      document.getElementById('loadMoreBtn').style.display = 'none';
+    }
+
+    /* ---------- Init & Events ---------- */
+    document.addEventListener('DOMContentLoaded', ()=>{
+      loadInitialBios(); 
+      loadInitialEmojiCombos(); 
+      loadInitialSymbols();
+
+      // typing effect for hero title
+      (function typeHero(){
+        const el = document.getElementById('typingText'); 
+        const text = 'Gen Z Bio Symbol Ideas';
+        el.textContent=''; 
+        let i=0;
+        const t = setInterval(()=>{ 
+          el.textContent += text.charAt(i); 
+          i++; 
+          if(i>=text.length) clearInterval(t); 
+        },50);
+      })();
+    });
+
+    // Event Listeners
+    document.getElementById('loadMoreBtn').addEventListener('click', loadMoreBios);
+    document.getElementById('loadMoreEmojiBtn').addEventListener('click', loadMoreEmojiCombos);
+    document.getElementById('loadMoreSymbolsBtn').addEventListener('click', loadMoreSymbols);
+    document.getElementById('randomBioBtn').addEventListener('click', showRandomBio);
+    document.getElementById('randomizeBtn').addEventListener('click', showRandomizedBios);
+    document.getElementById('searchInput').addEventListener('input', applySearch);
+    
+    // AI Generation
+    document.getElementById('aiGenerateBtn').addEventListener('click', () => {
+      const input = document.getElementById('aiInput').value.trim();
+      if (input.length === 0) {
+        alert('Please enter a description for the bios you want to generate.');
+        return;
+      }
+      
+      const bios = generateAdvancedBios(input, 6);
+      const emojis = generateAdvancedEmojiCombos(3);
+      const symbols = generateAdvancedSymbols(3);
+      
+      displayAIResults(bios, emojis, symbols);
+    });
+    
+    // Random Bio Modal
+    document.getElementById('closeRandomBio').addEventListener('click', () => {
+      document.getElementById('randomBioModal').style.display = 'none';
+    });
+    
+    document.getElementById('copyRandomBio').addEventListener('click', () => {
+      const bioText = document.getElementById('randomBioText').textContent;
+      navigator.clipboard.writeText(bioText).then(() => {
+        document.getElementById('copyRandomBio').innerHTML = '<i class="fas fa-check"></i> Copied!';
+        setTimeout(() => {
+          document.getElementById('copyRandomBio').innerHTML = '<i class="far fa-copy"></i> Copy';
+        }, 1500);
+        tinyConfetti(document.querySelector('.random-bio-content'));
+        incCopyCount(bioText);
+      });
+    });
+    
+    document.getElementById('newRandomBio').addEventListener('click', showRandomBio);
+    
+    // Navigation
+    document.getElementById('discoverBtn').addEventListener('click', () => {
+      document.getElementById('bios').scrollIntoView({behavior: 'smooth'});
+    });
+    
+    document.getElementById('generateBtn').addEventListener('click', () => {
+      document.getElementById('ai-generator').scrollIntoView({behavior: 'smooth'});
+    });
+    
+    document.getElementById('symbolsBtn').addEventListener('click', () => {
+      document.getElementById('symbols').scrollIntoView({behavior: 'smooth'});
+    });
+
+    // Top button
+    const topBtn = document.getElementById('topBtn');
+    window.addEventListener('scroll', ()=>{
+      topBtn.classList.toggle('show', window.scrollY > 300);
+    });
+    topBtn.addEventListener('click', ()=> window.scrollTo({top:0,behavior:'smooth'}));
+
+  </script>
+</body>
+</html>
